@@ -1,0 +1,3083 @@
+import java.util.Scanner;
+class test 
+{
+    public static void main (String args[])
+    {
+        Scanner sc=new Scanner(System.in);
+        int i,j;
+        for(i=4;i>=1;i--)
+        {
+            for(j=1;j<=i;j++)
+            {
+                System.out.print(j);
+            }
+             for(j=4-i;j>=1;j--)
+            {
+                System.out.print("  ");
+            }
+            for(j=i;j>=1;j--)
+            {
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+1
+0 0
+1 1 1
+0 0 0 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(i%2+"\t");
+    }
+    System.out.println();
+}
+
+
+0
+1 1
+0 0 0
+1 1 1 1
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print((i+1)%2+"\t");
+    }
+    System.out.println();
+}
+
+
+
+
+1
+0 0
+1 1 1
+0 0 0 0
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       if(i%2==0)
+       {
+            System.out.print("0\t");
+       }
+       else
+       {
+             System.out.print("1\t");
+       }
+    }
+    System.out.println();
+}
+
+@
+# #
+@ @ @
+# # # #
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       if(i%2==0)
+       {
+            System.out.print("#\t");
+       }
+       else
+       {
+             System.out.print("@\t");
+       }
+    }
+    System.out.println();
+}
+
+
+1
+1 0
+1 0 1
+1 0 1 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j%2+"\t");
+    }
+    System.out.println();
+}
+
+
+0
+0 1
+0 1 0
+0 1 0  1
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print((j+1)%2+"\t");
+    }
+    System.out.println();
+}
+
+
+0
+1 0
+0 1 0
+1 0 1 0
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print((i+j)%2+"\t");
+    }
+    System.out.println();
+}
+
+
+
+1
+0 1
+1 0 1
+0 1 0 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print((i+j+1)%2+"\t");
+    }
+    System.out.println();
+}
+
+
+11
+121
+1231
+12341
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    System.out.println(1);
+}
+
+
+11
+1221
+123321
+12344321
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+12344321
+123321
+1221
+11
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+1234
+ 123
+  12
+   1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     
+    System.out.println();
+}
+
+
+12344321
+ 123321
+  1221
+   11
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+1234321
+ 12321
+  121
+   1
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+   1
+  121
+ 12321
+1234321
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+   1
+  121
+ 12321
+1234321
+1234321
+ 12321
+  121
+   1
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+for(i=4;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+
+   1
+  121
+ 12321
+1234321
+ 12321
+  121
+   1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+for(i=3;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+
+1234321
+ 12321
+  121
+   1
+  121
+ 12321
+1234321
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+for(i=4;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+
+   1
+  121
+ 12321
+1234321
+ 12321
+  121
+   1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+for(i=3;i>=1;i--)
+{
+   for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+     for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+12344321
+123  321
+12    21
+1      1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+        System.out.print(" ")
+    }
+    for(j=i;j>=1;j--)
+    {
+      System.out.print(j);
+    }
+    System.out.println();
+}
+
+ 
+
+
+12344321
+123  321
+12    21
+1      1
+1      1
+12    21
+123  321
+12344321
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+        System.out.print(" ")
+    }
+    for(j=i;j>=1;j--)
+    {
+      System.out.print(j);
+    }
+    System.out.println();
+}
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+        System.out.print(" ")
+    }
+    for(j=i;j>=1;j--)
+    {
+      System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+1234321
+123 321
+12   21
+1     1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    if(i==4)
+    {
+        for(j=i-1;j>=1;j--)
+        {
+        System.out.print(j);
+        }
+        System.out.println();
+        continue;
+    }
+    for(j=1;j<=2*(4-i)-1;j++)
+    {
+        System.out.print(" ")
+    }
+    for(j=i;j>=1;j--)
+    {
+      System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i,j,c;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+       System.out.print(j);
+    }
+    c=i
+    if(i==4)
+    {
+        c=i-1;
+    }
+    
+    for(j=1;j<=2*(4-i)-1;j++)
+    {
+        System.out.print(" ")
+    }
+    for(j=c;j>=1;j--)
+    {
+      System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+1
+2 3
+4 5 6
+7 8 9 10
+
+
+
+
+
+
+
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+
+
+
+
+int i,j,c=1;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    { 
+        System.out.print(c+"\t");
+        c++;
+
+    }
+    System.out.println();
+}
+
+
+or
+
+
+int i,j=1;
+for(i=1;i<=4;i++)
+{
+    for(;j<=i*(i+1)/2;j++)
+    { 
+        System.out.print(j+"\t");
+        c++;
+
+    }
+    System.out.println();
+}
+
+A
+B C
+D E F
+G H I J
+
+
+
+
+ABCDCBA
+ ABCBA
+  ABA
+   A
+
+
+
+1
+3 2
+4 5 6
+10 9 8 7
+
+
+
+s
+s a
+s a g
+s a g a
+s a g a r 
+
+String s="ram":
+s.length();
+0 1 2
+r a m 
+s.charAt(0) r
+s.charAt(1)  a
+
+
+1
+1 3
+1 3 7
+1 3 7 2
+
+
+
+
+1 1 1 1
+1 0 0 1
+1 0 0 1
+1 1 1 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+************************************************************************
+factorial number
+
+3!  3*2*1   6
+4! 4*3*2*1   24 
+
+0!  1
+1!  1
+
+
+
+int no=3,f=1;
+while(no>0)
+{
+    f=no*f;
+    no--;
+}
+System.out.println("fctorial="+f);
+
+
+
+
+
+
+//keyboad input find factorial number
+import java.util.*;
+.
+.
+.
+Scanner sc=new Scanner(System.in);
+System.out.println("enter a number ");
+int no=sc.nextInt(),f=1;
+while(no>0)
+{
+    f=no*f;
+    no--;
+}
+System.out.println("fctorial="+f);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+******************************************************************************
+perfect number
+_______________
+6    1+2+3
+8     1+2+4  
+
+
+
+int no=6,d,s;
+d=1;
+s=0;
+while(d<=no/2)
+{
+    if(no%d==0)
+    {
+      s=s+d;
+    }
+    ++d;
+}
+if(no==s)
+System.out.println(no+" is perect number");
+else
+System.out.println(no+" not perfect number ");
+
+
+
+keyboard
+____________
+
+int no=sc.nextInt(),d,s;
+d=1;
+s=0;
+while(d<=no/2)
+{
+    if(no%d==0)
+    {
+      s=s+d;
+    }
+    ++d;
+}
+if(no==s)
+System.out.println(no+" is perect number");
+else
+System.out.println(no+" not perfect number ");
+
+
+display all perfect number upto range
+____________________________________
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a range ");
+        int range=sc.nextInt();
+        int no,d,s;
+        no=1;
+        while(no<=range)
+        {
+                 d=1;
+                s=0;
+                while(d<=no/2)
+                {
+                    if(no%d==0)
+                    {
+                      s=s+d;
+                    }
+                    ++d;
+                }
+                if(no==s)
+                System.out.println(no+" is perect number");
+            no++;
+        }
+
+     }
+  }
+
+
+
+C:\Users\HP\Desktop\oops java>java Test
+enter a range
+10000
+6 is perect number
+28 is perect number
+496 is perect number
+8128 is perect number
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**********************************************************************************8
+prime number
+________________
+
+
+int no=11,d,c;
+d=2;
+c=0;
+while(d<=no/2)
+{
+    if(no%d==0)
+    {
+       c++;
+       break;
+    }
+    ++d;
+}
+if(c==0)
+{
+    System.out.println(no+" is prime no");
+}
+else
+{
+    System.out.println(no+"  is not prime no ");
+}
+
+
+
+
+int range=sc.nextInt();
+int no,d,c;
+no=2;
+while(no<=range)
+{
+        d=2;
+        c=0;
+        while(d<=no/2)
+        {
+            if(no%d==0)
+            {
+               c++;
+               break;
+            }
+            ++d;
+        }
+        if(c==0)
+        {
+            System.out.println(no+" is prime no");
+        }
+    no++;
+
+}
+
+
+
+display all prime number upto range
+________________________________________
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a range ");
+        int range=sc.nextInt();
+        int no,d,c;
+          no=2;
+          while(no<=range)
+          {
+            d=2;
+            c=0;
+            while(d<=no/2)
+            {
+                if(no%d==0)
+                {
+                   c++;
+                   break;
+                }
+                ++d;
+            }
+            if(c==0)
+            {
+                System.out.println(no+" is prime no");
+            }
+            
+            ++no;
+        }
+     }
+  }
+
+  C:\Users\HP\Desktop\oops java>java Test
+enter a range
+50
+2 is prime no
+3 is prime no
+5 is prime no
+7 is prime no
+11 is prime no
+13 is prime no
+17 is prime no
+19 is prime no
+23 is prime no
+29 is prime no
+31 is prime no
+37 is prime no
+41 is prime no
+43 is prime no
+47 is prime no
+
+
+
+
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a range ");
+        int range=sc.nextInt();
+        int no,d,c,s;
+          no=2;
+          s=0;
+          while(no<=range)
+          {
+            d=2;
+            c=0;
+            while(d<=no/2)
+            {
+                if(no%d==0)
+                {
+                   c++;
+                   break;
+                }
+                ++d;
+            }
+            if(c==0)
+            {
+                 s=s+no;
+                System.out.println(no+" is prime no");
+            }
+            
+            ++no;
+        }
+        System.out.println("sum of all prime no="+s);
+     }
+  }
+
+  o/p:
+  enter a range
+10
+2 is prime no
+3 is prime no
+5 is prime no
+7 is prime no
+sum of all prime no=17
+
+
+
+4
+4 3
+4 3 2 
+4 3 2 1
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=4;j>=i;j--)
+    {
+        System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+11
+121
+1231
+12341
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    System.out.println(1);
+}
+
+
+
+11
+1221
+123321
+12344321
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=i;j>=1;j--)
+    {
+    System.out.print(j);
+    }
+    System.out.println();
+}
+
+   1
+  12
+ 123
+1234
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+
+
+}
+
+or
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=4-i;j++)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+
+
+}
+
+
+
+
+
+   1
+  121
+ 12321
+1234321
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+
+
+}
+
+
+   1
+  121
+ 12321
+1234321
+ 12321
+  121
+   1
+
+
+1234321
+ 12321
+  121
+   1
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+        int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+
+}
+
+
+     }
+  }
+
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a range ");
+        int i,j,r=sc.nextInt();
+for(i=r;i>=1;i--)
+{
+    for(j=r-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print("*");
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print("*");
+    }
+    System.out.println();
+
+}
+
+
+     }
+  }
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+
+
+}
+
+for(i=3;i>=1;i--)
+{
+    for(j=4-i;j>=1;j--)
+    {
+       System.out.print(" ");
+    }
+
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+
+
+}
+
+
+
+  12344321
+  123  321
+  12    21
+  1      1
+
+int i,j;
+int c=0;
+for(i=4;i>=1;i--)
+{
+         for(j=1;j<=i;j++)
+         {
+         System.out.print(j);
+         }
+         for(j=1;j<=c;j++)
+         {
+           System.out.print(" ");
+         }
+         for(j=i;j>=1;j--)
+         {
+         System.out.print(j);
+         }
+         System.out.println();
+         c=c+2;
+ }
+
+
+
+ or
+ without c
+
+ int i,j;
+
+for(i=4;i>=1;i--)
+{
+         for(j=1;j<=i;j++)
+         {
+         System.out.print(j);
+         }
+         for(j=1;j<=2*(4-i);j++)
+         {
+           System.out.print(" ");
+         }
+         for(j=i;j>=1;j--)
+         {
+         System.out.print(j);
+         }
+         System.out.println();
+        
+ }
+
+
+
+
+  12344321
+  123  321
+  12    21
+  1      1
+  1      1
+  12    21
+  123  321
+  12344321
+
+
+  int i,j;
+
+for(i=4;i>=1;i--)
+{
+         for(j=1;j<=i;j++)
+         {
+         System.out.print(j);
+         }
+         for(j=1;j<=2*(4-i);j++)
+         {
+           System.out.print(" ");
+         }
+         for(j=i;j>=1;j--)
+         {
+         System.out.print(j);
+         }
+         System.out.println();
+        
+ }
+for(i=1;i<=4;i++)
+{
+         for(j=1;j<=i;j++)
+         {
+         System.out.print(j);
+         }
+         for(j=1;j<=2*(4-i);j++)
+         {
+           System.out.print(" ");
+         }
+         for(j=i;j>=1;j--)
+         {
+         System.out.print(j);
+         }
+         System.out.println();
+        
+ }
+
+
+
+
+1234321
+123 321
+12   21
+1     1
+
+
+
+
+
+
+
+1234321
+123 321
+12   21
+1     1
+1     1
+12   21
+123 321
+1234321
+
+
+
+ABCDCBA
+ ABCBA
+  ABA
+   A
+
+for(i=68;i>=65;i--)
+{
+    for(j=68-i;j>=1;j--)
+    {
+      System.out.print(" ");
+    }
+    for(j=65;j<=i;j++)
+    {
+        System.out.print((char)j);
+    }
+    for(j=i-1;j>=65;j--)
+    {
+        System.out.print((char)j);
+    }
+}
+
+
+
+
+
+1
+2 3
+4 5 6
+7 8 9 10
+
+int i,j,c;
+c=1;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(c+"\t");
+        c++;
+    }
+    System.out.println();
+}
+
+
+or
+without c
+
+
+int i,j;
+j=1;
+for(i=1;i<=4;i++)
+{
+    for(;j<=i*(i+1)/2;j++)
+    {
+        System.out.print(j+"\t");
+       
+    }
+    System.out.println();
+}
+
+
+
+1
+3 2
+4 5 6
+10 9 8 7
+
+
+
+
+A
+B C
+D E F
+G H I J
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+int i,j,c;
+c=65;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print((char)c+"\t");
+        c++;
+       
+    }
+    System.out.println();
+}
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 2 3 4
+System.out.println("1 2 3  4");
+
+1 2 3 4
+int j;
+for(j=1;j<=4;j++)
+{
+    System.out.print(j+"\t");
+}
+System.out.println()
+
+
+1 2 3 4 5
+
+int j;
+for(j=1;j<=5;j++)
+{
+    System.out.print(j+"\t");
+}
+System.out.println()
+
+int j;
+int c=5;
+for(j=1;j<=c;j++)
+{
+    System.out.print(j+"\t");
+}
+System.out.println()
+
+
+
+Scanner sc=new Scanner(System.in);
+System.out.println("enter  c value ");
+int j;
+int c=sc.nextInt();
+for(j=1;j<=c;j++)
+{
+    System.out.print(j+"\t");
+}
+System.out.println()
+
+
+* * * * *
+int j;
+for(j=1;j<=5;j++)
+{
+    System.out.print("*\t");
+}
+System.out.println()
+
+
+
+4 3 2 1
+int j;
+for(j=4;j>=1;j--)
+{
+    System.out.print(j+"\t");
+}
+System.ot.println();
+
+
+
+1 2 3 4
+1 2 3 4
+1 2 3 4
+
+sopln("1 2 3 4");
+sopln("1 2 3 4");
+sopln("1 2 3 4");
+
+
+1 2 3 4
+1 2 3 4
+1 2 3 4
+
+int i;
+for(i=1;i<=3;i++)
+{
+    sopln("1 2 3 4");
+}
+
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+int i;
+for(i=1;i<=4;i++)
+{
+    sopln("1 2 3 4");
+}
+
+
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4 5
+int i;
+for(i=1;i<=4;i++)
+{
+    sopln("1 2 3 4 5");
+}
+
+
+
+
+
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4 5
+int i,j;
+for(i=1;i<=4;i++)
+{
+    
+    for(j=1;j<=5;j++)
+    {
+       System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+
+class Test
+{
+    public static void main(String arg[])
+    {
+        int i,j;
+        for(i=1;i<=2;i++)
+        {
+            
+            for(j=1;j<=4;j++)
+            {
+               System.out.println("i="+i+"  j="+j);
+            }
+            System.out.println();
+        }
+
+
+    }
+}
+C:\Users\HP\Desktop\loop pattee>java Test
+i=1  j=1
+i=1  j=2
+i=1  j=3
+i=1  j=4
+
+i=2  j=1
+i=2  j=2
+i=2  j=3
+i=2  j=4
+
+
+int i,j;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+1 2 3 4
+1 2 3 4
+1 2 3 4
+
+
+int i,j;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(i+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+1 1 1 1
+2 2 2 2
+3 3 3 3
+
+
+
+int i,j;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print("*"+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+* * * *
+* * * *
+* * * *
+
+
+
+
+
+
+int i,j;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(1+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+1 1 1 1 
+1 1 1 1
+1 1 1 1
+
+
+int i,j;
+int c=1;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(c+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+1 1 1 1 
+1 1 1 1
+1 1 1 1
+
+
+int i,j;
+int c=1;
+for(i=1;i<=3;i++)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(c+"\t");
+       ++c;
+    }
+    System.out.println();
+}
+
+o/p:
+1 2  3 4
+5 6  7 8
+9 10 11 12
+
+
+
+
+int i,j;
+for(i=3;i>=1;i--)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+1 2 3 4
+1 2 3 4
+1 2 3 4
+
+
+
+int i,j;
+for(i=3;i>=1;i--)
+{
+    
+    for(j=1;j<=4;j++)
+    {
+       System.out.print(i+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+3 3 3 3
+2 2 2 2
+1 1 1 1
+
+
+
+int i,j;
+int r=3,c=4;
+for(i=1;i<=r;i++)
+{
+    
+    for(j=1;j<=c;j++)
+    {
+       System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+Scanner sc=new Scanner(System.in);
+System.out.println("enter r and c ");
+int i,j;
+int r=sc.nextInt(),c=sc.nextInt();
+for(i=1;i<=r;i++)
+{
+    
+    for(j=1;j<=c;j++)
+    {
+       System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+C:\Users\HP\Desktop\loop pattee>java Test
+enter r and c
+4
+5
+1       2       3       4       5
+1       2       3       4       5
+1       2       3       4       5
+1       2       3       4       5
+
+
+
+
+4 3 2 1
+4 3 2 1
+4 3 2 1
+
+
+int i,j;
+for(i=1;i<=3;i++)
+{
+    for(j=4;j>=1;j--)
+    {
+        System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+1
+1 2
+1 2 3
+1 2 3 4
+
+int i,j;
+
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+1 2 3 4
+1 2 3
+1 2
+1
+
+int i,j;
+
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+1 2 3 4
+1 2 3
+1 2
+1
+
+int i,j;
+int r=4;
+for(i=r;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j+"\t");
+    }
+    System.out.println();
+}
+
+
+
+int i,j;
+
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(i+"\t");
+    }
+    System.out.println();
+}
+
+o/p:
+4 4 4 4
+3 3 3
+2 2
+1
+
+
+
+
+
+
+4 3 2 1
+4 3 2
+4 3
+4
+
+for(i=1;i<=4;i++)
+{
+        for(j=4;j>=i;j--)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+ 4
+ 4 3
+ 4 3 2
+ 4 3 2 1
+
+ for(i=4;i>=1;i--)
+{
+        for(j=4;j>=i;j--)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+
+1
+2 1
+3 2 1
+4 3 2 1
+
+
+ for(i=1;i<=4;i++)
+{
+        for(j=i;j>=1;j--)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+
+
+
+4 3 2 1
+3 2 1
+2 1
+1
+ for(i=4;i>=1;i--)
+{
+        for(j=i;j>=1;j--)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+
+4
+3 4
+2 3 4
+1 2 3 4
+
+ for(i=4;i>=1;i--)
+{
+        for(j=i;j<=4;j++)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+
+ 1 2 3 4
+ 2 3 4
+ 3 4
+ 4
+
+
+
+ for(i=1;i<=4;i++)
+{
+        for(j=i;j<=4;j++)
+        {
+            System.out.print(j+"\t");
+        }
+        System.out.println();
+}
+
+
+
+ A  B C D
+int j;
+ for(j=65;j<=68;j++)
+ {
+    System.out.print((char)j+"\t");
+ }
+
+
+D C B A
+
+
+
+A B C D
+A B C D
+A B C D
+
+D C B A
+D C B A
+D C B A
+
+
+A A A A
+B B B B
+C C C C
+
+
+C C C C
+B B B B
+A A A A
+
+
+
+A
+A B
+A B C
+A B C D
+
+
+
+A B C D
+A B C
+A B
+A
+
+
+
+D C B A
+D C B
+D C
+D
+
+
+A
+B A
+C B A
+D C B A
+
+
+
+D 
+C D
+B C D
+A B C D
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+1 2
+1 2 3
+1 2 3 4
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j+"\t"); 
+    }
+    System.out.println();
+}
+
+
+D
+C D
+B C D
+A B C D
+
+int i,j;
+for(i=68;i>=65;i--)
+{
+    for(j=i;j<=68;j++)
+    {
+        System.out.print(char(j)+"\t");
+    }
+    System.out.println();
+}
+
+
+
+1
+2 3
+4 5 6
+7 8 9 10
+
+
+ 
+
+or
+int i,j=1;
+for(i=1;i<=4;i++)
+{
+    for(;j<=i*(i+1)/2;j++)
+    {
+        System.out.print(j+"\t"); 
+        
+    }
+    System.out.println();
+}
+
+
+
+
+A
+B C
+D E F
+G H I J
+
+int i,j,c=65;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print((char)c+"\t");
+        c++; 
+    }
+    System.out.println();
+}
+
+1
+0 0
+1 1 1
+0 0 0 0
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(i%2+"\t"); 
+    }
+    System.out.println();
+}
+
+
+or
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        if(i%2==0)
+        System.out.print("0\t"); 
+        else
+        System.out.print("1\t"); 
+    }
+    System.out.println();
+}
+
+
+
+0
+1 1
+0 0 0
+1 1 1 1
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print((i+1)%2+"\t"); 
+    }
+    System.out.println();
+}
+
+
+
+
+1
+1 0
+1 0 1
+1 0 1 0
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j%2+"\t");
+    }
+    System.out.println();
+}
+
+
+0
+0 1
+0 1 0
+0 1 0 1
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print((j+1)%2+"\t");
+    }
+    System.out.println();
+}
+
+
+0
+1 0
+0 1 0
+1 0 1 0
+
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print((i+j)%2+"\t");
+    }
+    System.out.println();
+}
+
+or
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        if((i+j)%2==0)
+        {
+        System.out.print("0\t");
+        }
+        else
+        {
+          System.out.print("1\t");
+        }
+    }
+    System.out.println();
+}
+
+
+
+1
+0 1
+1 0 1
+0 1 0 1
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        if((i+j)%2==0)
+        {
+        System.out.print("1\t");
+        }
+        else
+        {
+          System.out.print("0\t");
+        }
+    }
+    System.out.println();
+}
+
+
+@
+# @
+@ # @
+# @ # @
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        if((i+j)%2==0)
+        {
+        System.out.print("@\t");
+        }
+        else
+        {
+          System.out.print("#
+          \t");
+        }
+    }
+    System.out.println();
+}
+
+
+11
+121
+1231
+12341
+
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    System.out.println(1);
+}
+
+
+11
+1221
+123321
+12344321
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    for(j=i;j>=1;j--)
+    {
+     System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+    1
+   12
+  123
+ 1234
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=4-i;j>=1;j--)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    
+    System.out.println();
+}
+
+or
+    1
+   12
+  123
+ 1234
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=4-i;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    
+    System.out.println();
+}
+
+
+
+
+
+
+
+
+
+
+    1
+   121
+  12321
+ 1234321
+
+int i,j;
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=4-i;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+1234321
+ 12321
+  121
+   1
+ int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=4-i;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    for(j=i-1;j>=1;j--)
+    {        
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+
+1234321
+ 12321
+  121
+   1
+  121
+ 12321
+1234321
+ int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=4-i;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    for(j=i-1;j>=1;j--)
+    {        
+       System.out.print(j);
+    }
+    System.out.println();
+}
+//
+for(i=2;i<=4;i++)
+{
+    for(j=1;j<=4-i;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j); 
+    }
+    for(j=i-1;j>=1;j--)
+    {
+       System.out.print(j);
+    }
+    System.out.println();
+}
+
+
+12344321
+123  321
+12    21
+1      1
+
+int i,j,c=0;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=1;j<=c;j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=i;j>=1;j--)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+    c=c+2;
+}
+
+
+
+12344321
+123  321
+12    21
+1      1
+
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=i;j>=1;j--)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+    
+}
+
+
+
+
+
+
+12344321
+123  321
+12    21
+1      1
+1      1
+12    21
+123  321
+12344321
+int i,j;
+for(i=4;i>=1;i--)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=i;j>=1;j--)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+    
+}
+
+
+for(i=1;i<=4;i++)
+{
+    for(j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    for(j=1;j<=2*(4-i);j++)
+    {
+      System.out.print(" ");
+    }
+    for(j=i;j>=1;j--)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+    
+}
+
+
+1234321
+123 321
+12   21
+1     1
+
+
+1234321
+123 321
+12   21
+1     1
+1     1
+12   21
+123 321
+1234321
+
+
+
+
+   A
+  ABA
+ ABCBA
+ABCDCBA
+
+
+
+1234321
+123 321
+12   21
+1     1
+
+
+
+
+
+class Test
+{
+    public static void main(String arg[])
+    {
+
+    int i,j;
+    for(i=4;i>=1;i--)
+    {
+        for(j=1;j<=i;j++)
+        {
+         System.out.print(j);
+        }
+        if(i==4)
+        {
+           for(j=i-1;j>=1;j--)
+           {
+             System.out.print(j);
+           }
+           System.out.println();
+           continue;
+        }
+        for(j=1;j<=2*(4-i)-1;j++)
+        {
+          System.out.print(" ");
+        }
+        for(j=i;j>=1;j--)
+        {
+          System.out.print(j);
+        }
+        System.out.println();
+    }
+
+    }
+}

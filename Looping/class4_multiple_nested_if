@@ -1,0 +1,209 @@
+multiple if
+_________________
+A program contain more than one if . every if condtion must checking
+
+class Test
+{
+    public static void main(String arg[])
+    {
+       int a=5;
+       if(a>4)
+       {
+          System.out.println("hi");
+       }
+       if(a<4)
+       {
+          System.out.println("bye");
+       }
+       if(a!=4)
+       {
+          System.out.println("ok");
+       }
+    }
+}
+
+o/p:
+hi
+ok
+
+//wap take a no from keyboad check no is 0 +ve -ve using multiple if
+
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+         Scanner sc=new Scanner(System.in);
+         System.out.println("enter a number ");
+         int no=sc.nextInt();
+         if(no==0)
+         {
+            System.out.println("zero");
+         }
+         if(no>0)
+         {
+            System.out.println("+ve");
+         }
+         if(no<0)
+         {
+            System.out.println("-ve");
+         }
+    }
+}
+
+nested if 
+___________
+
+if(condtion1)
+{
+    
+    if(condtion2)
+    {
+          job execute;
+    }
+}
+
+
+nested if and mult if differnet
+
+//wap take a number from keyboad check no is  2 digit number using nested if
+
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a number ");
+        int no=sc.nextInt();
+        if(no>9)
+        {
+             if(no<100)
+             {
+                 System.out.println("2 digit number ");
+             }
+        }
+    }
+}
+
+
+nested if convert to single if  using  && operator
+
+
+//wap take a number from keyboad check no is  2 digit number using nested if
+
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a number ");
+        int no=sc.nextInt();
+        if(no>9 &&no<100)
+             {
+                 System.out.println("2 digit number ");
+             }
+        
+    }
+}
+
+
+
+
+
+
+//wap take a number from keyboad check no is  2 digit number using nested if
+
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a number ");
+        int no=sc.nextInt();
+        //convert -ve to +ve
+        if(no<0)
+        {
+            no=-no;
+        }
+        //check 2 digit no
+        if(no>9 &&no<100)
+             {
+                 System.out.println("2 digit number ");
+             }
+        
+    }
+}
+
+
+
+
+'A'  65
+'B'  66
+
+'Z'   90
+
+
+'a'   97
+'b'   98
+
+'z'   122
+
+
+'0'   48
+
+//wap take char from keyboad check char is upper case
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a char ");
+        char ch=sc.next().charAt(0);
+        if(ch>='A')
+        {
+            if(ch<='Z')
+            {
+                System.out.println("upper case");
+            }
+        }
+        
+    }
+}
+
+
+
+
+
+
+
+or
+
+
+
+
+//wap take char from keyboad check char is upper case
+import java.util.Scanner;
+class Test
+{
+    public static void main(String arg[])
+    {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a char ");
+        char ch=sc.next().charAt(0);
+        if(ch>='A' &&ch<='Z')
+            {
+                System.out.println("upper case");
+            }  
+    }
+}
+
+

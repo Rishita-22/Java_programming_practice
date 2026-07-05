@@ -1,0 +1,396 @@
+method 
+___________
+predefined
+
+
+userdfefined
+
+
+How to define method
+___________________
+
+modifier  returntype  methodname(formal argument)
+{
+    variable 
+    logic 
+    return ;
+}
+
+static  int add(int a,int b)
+{
+    int c;
+    c=a+b;
+    return c;
+}
+
+How to method call
+________________
+methodname(actual argument/parameter);
+
+add(10,20);
+
+we can write method program 4 way
+______________________________
+
+(1)no return value no agument
+(2)no return value with argumment
+(3)return value with no argumnet
+(4)return value with argument
+
+//add two number without using method
+class Test
+{
+    public static void main(String arg[])
+    {
+       int no1,no2;
+       no1=10;
+       no2=20;
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+}
+
+o/p:
+sum=30
+
+//add two number without using method
+class Test
+{
+    public static void main(String arg[])
+    {
+       int no1,no2;
+       no1=10;
+       no2=20;
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+       no1=30;
+       no2=40;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+}
+
+o/p;
+sum=30
+sum=70
+
+
+//add two number without using method using Scanner class
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+       int no1,no2;
+       int s;
+       Scanner sc=new Scanner(System.in);
+       System.out.println("enter two nos ");
+       no1=sc.nextInt();
+       no2=sc.nextInt();
+       s=no1+no2;
+       System.out.println("sum="+s);
+       System.out.println("enter two nos ");
+       no1=sc.nextInt();
+       no2=sc.nextInt();
+       s=no1+no2;
+       System.out.println("sum="+s);
+       
+    }
+
+}
+
+O/P:
+enter two nos
+10
+20
+sum=30
+enter two nos
+40
+50
+sum=90
+
+
+
+
+//no return value no argument 
+
+import java.util.*;
+class Test
+{
+    static void add()
+    {
+       int no1,no2;
+       int s;
+       Scanner sc=new Scanner(System.in);
+       System.out.println("enter two nos ");
+       no1=sc.nextInt();
+       no2=sc.nextInt();
+       s=no1+no2;
+       System.out.println("sum="+s);
+       return ;
+    }
+    public static void main(String arg[])
+    {
+       add();
+
+    }
+
+}
+
+
+
+
+
+
+
+import java.util.*;
+class Test
+{
+    static void add()
+    {
+       int no1,no2;
+       int s;
+       Scanner sc=new Scanner(System.in);
+       System.out.println("enter two nos ");
+       no1=sc.nextInt();
+       no2=sc.nextInt();
+       s=no1+no2;
+       System.out.println("sum="+s);
+       return ;
+    }
+    public static void main(String arg[])
+    {
+       add();
+       add();
+
+    }
+
+}
+
+
+//find the simpleinterset using method no return value no argument
+
+import java.util.*;
+class Test
+{
+    static void sical()
+    {
+       double p,r,t,si;
+       Scanner sc=new Scanner(System.in);
+       System.out.println("enter p r and t ");
+       p=sc.nextDouble();
+       r=sc.nextDouble();
+       t=sc.nextDouble();
+       si=p*r*t/100;
+       System.out.println("simpleinterset="+si);
+       return ;
+    }
+    public static void main(String arg[])
+    {
+       sical();
+
+    }
+
+}
+
+
+no return value with argument
+_______________________________
+
+
+
+class Test
+{
+    static void add(int no1,int no2)
+    {
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+    public static void main(String arg[])
+    {
+       add(10,20);
+    }
+
+}
+
+
+
+
+keyboad input no return value with argument
+________________
+import java.util.*;
+class Test
+{
+    static void add(int no1,int no2)
+    {
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("enter two nos ");
+       add(sc.nextInt(),sc.nextInt());
+    }
+
+}
+
+or
+
+
+import java.util.*;
+class Test
+{
+    static void add(int no1,int no2)
+    {
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("enter two nos ");
+      int x=sc.nextInt();
+      int y=sc.nextInt();
+       add(x,y);
+    }
+
+}
+
+or
+
+
+import java.util.*;
+class Test
+{
+    static void add(int no1,int no2)
+    {
+       int s;
+       s=no1+no2;
+       System.out.println("sum="+s);
+    }
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("enter two nos ");
+      int no1=sc.nextInt();
+      int no2=sc.nextInt();
+       add(no1,no2);
+    }
+
+}
+
+
+
+//no return value with argument find the simpleinterset
+
+
+import java.util.*;
+class Test
+{
+    static void sical(double p,double r,double t)
+    {
+       si=p*r*t/100;
+       System.out.println("simpleinterset="+si);
+       return ;
+    }
+    public static void main(String arg[])
+    {
+        double p,r,t,si;
+       Scanner sc=new Scanner(System.in);
+       System.out.println("enter p r and t ");
+       p=sc.nextDouble();
+       r=sc.nextDouble();
+       t=sc.nextDouble();
+       sical(p,r,t);
+
+    }
+
+}
+
+
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      int no;
+      System.out.println("enter a no ");
+      no=sc.nextInt();
+      if(no%2==0)
+      {
+        System.out.println("even no ");
+      }
+      else
+      {
+      System.out.println("odd  no ");
+      }
+    }
+}
+
+method name -check
+
+
+
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      int no;
+      int f;
+      System.out.println("enter a no ");
+      no=sc.nextInt();
+      f=1;
+      while(no>0)
+      {
+        f=f*no;
+        no--;
+      }
+      System.out.println("factorial="+f);
+
+    }
+}
+
+methodname :factcheck
+
+
+
+
+
+
+import java.util.*;
+class Test
+{
+    public static void main(String arg[])
+    {
+      Scanner sc=new Scanner(System.in);
+      String name;
+      int rollno;
+      double mark;
+      System.out.println("enter name rollno and mark ");
+      name=sc.nextLine();
+      rollno=sc.nextInt();
+      mark=sc.nextDouble();
+      System.out.println("my name="+name);
+      System.out.println("my rollno="+rollno);
+      System.out.println("my mark="+mark);
+
+    }
+}
+
+method name :show
+
+
+
+
+
+
+

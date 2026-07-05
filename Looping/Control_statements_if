@@ -1,0 +1,247 @@
+condtional control statement
+____________________________
+if
+if else
+else if
+
+selection control statement
+_____________________________
+switch
+
+
+looping control satement
+_________________________
+while
+do while
+for
+
+
+
+jumping control statment
+__________________________
+break
+continue
+return 
+exit()
+
+
+
+if  statemnt
+_________________
+
+
+if(condtion)
+{
+	  
+	  true block;
+
+}
+
+condtion must be bollean type  
+
+
+class Test
+{
+	 public static void main(String arg[])
+	 {
+	      if(true)
+	      {
+	          System.out.println("A");
+	      }
+	      System.out.println("B");
+	 }
+}
+
+o/p:
+A
+B
+
+class Test
+{
+	 public static void main(String arg[])
+	 {
+	      if(false)
+	      {
+	          System.out.println("A");
+	      }
+	      System.out.println("B");
+	 }
+}
+
+o/p:
+B
+
+class Test
+{
+	 public static void main(String arg[])
+	 {
+	      if(1)
+	      {
+	          System.out.println("A");
+	      }
+	      System.out.println("B");
+	 }
+}
+
+o/p:
+error  int can not convert to boolean
+
+class Test
+{
+	 public static void main(String arg[])
+	 {
+	     int a=5;
+	      if(a>4)
+	      {
+	          a=10;
+	      }
+	      System.out.println(a);
+	 }
+}
+
+o/p:
+10
+
+class Test
+{
+	 public static void main(String arg[])
+	 {
+	     int a=5;
+	      if(a<4)
+	      {
+	          a=10;
+	      }
+	      System.out.println(a);
+	 }
+}
+
+o/p:
+5
+
+//wap take a number from keyboad check no is +ve
+
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no>=0)
+	    {
+	       System.out.println("+Ve");
+	     }
+	}
+}
+
+
+
+
+
+//wap take a number from keyboad check no is -ve
+
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no<0)
+	    {
+	       System.out.println("-Ve");
+	     }
+	}
+}
+
+
+
+//wap take a number from keyboad convert -ve to +ve
+
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no<0)
+	    {
+	       no=-no;
+	     }
+	     System.out.println(no);
+	}
+}
+
+//wap take a number from keyboadcheck no is zero
+
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no==0)
+	    {
+	      
+	     System.out.println("zero");
+	     }
+	}
+}
+
+
+//check no is even no
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no%2==0)
+	    {
+	      
+	     System.out.println("even no");
+	     }
+	}
+}
+//check no is odd no
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no=sc.nextInt();
+	    if(no%2!=0)
+	    {
+	      
+	     System.out.println("odd no");
+	     }
+	}
+}
+//take two no check both nos are same
+import java.util.Scanner;
+class Test
+{
+	public static void main(String arg[])
+	{
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("enter a number ");
+	    int no1=sc.nextInt();
+	    System.out.println("enter another number ");
+	    int no2=sc.nextInt();
+	    if(no1==o2)
+	    {
+	      
+	     System.out.println("both nos same");
+	     }
+	}
+}
